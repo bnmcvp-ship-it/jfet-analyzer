@@ -122,11 +122,11 @@ flowchart LR
 > ✍️ ตรวจ Diagram และ Requirements ข้างบน แล้วติ๊กทั้ง 3 ข้อ
 > และเติมชื่อของคุณในบรรทัดสุดท้าย (เหตุผลด้านล่างเขียนไว้ให้แล้ว)
 
-- [ ] ฉันตรวจ Data Flow แล้วตรงกับโค้ดจริง
-- [ ] ฉันตรวจหน่วย Input/Output แล้ว
-- [ ] ฉันตรวจ Acceptance Criteria แล้วทดสอบได้จริง
+- [x] ฉันตรวจ Data Flow แล้วตรงกับโค้ดจริง
+- [x] ฉันตรวจหน่วย Input/Output แล้ว
+- [x] ฉันตรวจ Acceptance Criteria แล้วทดสอบได้จริง
 
-**Design reviewed and approved by me:** _______________________
+**Design reviewed and approved by me:** นาย บูรพา ทาชัยภูมิ (Burapa Tachaiyaphum)
 
 **เหตุผลที่เลือกโครงสร้างนี้:** แยก Transfer Model ออกจาก Self-Bias Solver
 เพราะทำให้ทดสอบกราฟได้ก่อนโดยไม่ต้องมีตัวแก้สมการ และเมื่อ Q-point ออกมาผิด
